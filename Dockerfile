@@ -16,4 +16,5 @@ RUN wget https://github.com/cloudflare/cloudflared/releases/latest/download/clou
     chmod +x cloudflared-linux-amd64
 
 USER 1000
-CMD xrdp -n & ./cloudflared-linux-amd64 tunnel --url tcp://localhost:13389
+
+CMD xrdp-sesman && xrdp -n & ./cloudflared-linux-amd64 tunnel --url tcp://localhost:13389
